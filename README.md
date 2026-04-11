@@ -74,29 +74,29 @@ Whether you use vertical monitors, horizontal layouts, or massive ultrawides, Tu
 
 ## ❓ Frequently Asked Questions (FAQ)
 
-**Q: I launched the app, but nothing happened. Where is it?**
+**Q: I launched the app, but nothing happened. Where is it?**  
 A: Tunnel Vision has no traditional UI to prevent adding to your screen clutter. It runs silently in the background. Look for the "TV" icon in your System Tray (bottom right) or press `Ctrl + Alt + T` to activate it.
 
-**Q: The tutorial text is stuck on my screen!**
+**Q: The tutorial text is stuck on my screen!**  
 A: Press **Ctrl + Alt + T**. This dismisses the tutorial and tells the app you are ready. It will not show up again.
 
-**Q: I want to see the tutorial again. How?**
+**Q: I want to see the tutorial again. How?**  
 A: Navigate to `%LOCALAPPDATA%/Tunnel Vision/` and delete the file named `tutorial.done`.
 
-**Q: I work on an ultrawide monitor. Will it black out my whole screen if my app isn't maximized?**
+**Q: I work on an ultrawide monitor. Will it black out my whole screen if my app isn't maximized?**  
 A: No! Tunnel Vision creates a "Spotlight Effect." It isolates the exact dimensions of your active window and shrouds the rest of the screen behind it, making it perfect for ultrawide users who tile their windows.
 
-**Q: How do I stop the red "Nudge" pulse when I'm doing valid research?**
+**Q: How do I stop the red "Nudge" pulse when I'm doing valid research?**  
 A: If you need to use a browser for research without being nudged, simply make that window active and press `Ctrl + Shift + V` to give it a Temporary Visual Pass. It will bypass the nudge timer until you close the app.
 
-**Q: My background music keeps getting quiet when I click into Word/VSCode. How do I stop this?**
+**Q: My background music keeps getting quiet when I click into Word/VSCode. How do I stop this?**  
 A: This is the Smart Audio Ducking feature. To keep your music playing at full volume, open Settings from the System Tray, use the Dropdown Selector to find your music app (e.g., Spotify, Chrome), and add it to your **Audio Whitelist**. Alternatively, use `Ctrl + Alt + A` to toggle Audio Ducking off globally.
 
-**Q: Does this app record my screen or track my data?**
+**Q: Does this app record my screen or track my data?**  
 A: Absolutely not. Tunnel Vision is 100% local and lightweight. It requires no network connection, does not phone home, and does not track your data. The only files it reads or writes are your local configuration and error logs.
 
-**Q: My games are minimizing or stuttering when I alt-tab!**
+**Q: My games are minimizing or stuttering when I alt-tab!**  
 A: Tunnel Vision uses GPU acceleration for the shroud. If you are gaming, it is highly recommended to globally disable Tunnel Vision (`Ctrl + Alt + T`) or add your game executable to the Visual Whitelist to prevent the shroud from rendering over your game.
 
-**Q: Where can I find hex codes for custom shroud colors?**
+**Q: Where can I find hex codes for custom shroud colors?**  
 A: You can use any standard hex color picker! A simple way is to search [Google Color Picker](https://www.google.com/search?q=color+picker), find a color you like, copy the HEX code (including the `#`), and paste it into your Settings.
